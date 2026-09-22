@@ -1,6 +1,14 @@
 # Transactions — Sérialisation, Gas, Exécution
 
-> **Module** : `src/tx.hpp/.cpp`  
+> **Module** : `src/tx.hpp/.cpp`
+
+---
+
+## 📘 About
+
+**Description** : Structure transaction canonique sur 160 octets fixe + données variables. Champs : nonce (u256), gasPrice (u256), gasLimit (u256), to (fix20), value (u256), data (bytes). Validation préalable : chainId, signature ECDSA, nonce correspondance, solde suffisant. Modèle gas : 21000 base + 100*data.size(), création contrat +32000. Nonce politique : tx.nonce == state.nonce(sender), protection replay via CHAIN_ID. Types : transfert simple, création contrat, appel contrat.
+
+**Tags** : #transaction #serialization #gas #ecdsa #nonce #replay-protection #chainid #modell-gas  
 > **Auteur** : Martial Zinsou
 
 ---

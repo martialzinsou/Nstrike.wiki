@@ -1,6 +1,14 @@
 # State and Accounts — Comptes, Stockage, Racines d'État
 
-> **Module** : `src/state.hpp/.cpp`  
+> **Module** : `src/state.hpp/.cpp`
+
+---
+
+## 📘 About
+
+**Description** : Modèle de compte complet avec adresse (fix20), nonce (u256), balance (u256), codeHash (fix32), storageRoot (fix32). Slots storage : slot 0 = totalSupply, slot 1 = name, slot 2 = symbol, slot 3 = decimals, slot 4 = balances[addr] via keccak, slot 5 = allowance via double-keccak. Racines d'état : stateRoot(), storageRoot(), codeHash() implémentées avec keccak accumulative hashing.
+
+**Tags** : #state #accounts #storage #root #hash #account-model #u256 #fix32 #keccak  
 > **Auteur** : Martial Zinsou
 
 ---

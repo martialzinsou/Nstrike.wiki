@@ -1,6 +1,14 @@
 # RPC Specification — JSON-RPC 2.0
 
-> **Module** : `src/rpc.hpp/.cpp`  
+> **Module** : `src/rpc.hpp/.cpp`
+
+---
+
+## 📘 About
+
+**Description** : Serveur JSON-RPC 2.0 en stdio avec 9 endpoints supportés : getbalance, sendtx, getblock, getblockcount, getgasprice, mine, chainstatus, deploytoken, callcontract. Format requête/réponse standard JSON-RPC 2.0. Formats de données : address (20 octets hex), quantity/u256 (64 hex chars), boolean, string. Codes d'erreur : -32700 (parse), -32600 (invalid request), -32601 (method not found), -32602 (invalid params), -32603 (internal). Mode interaction : lecture stdin, écriture stdout.
+
+**Tags** : #json-rpc #rpc #stdio #api #endpoints #json #method #getbalance #sendtx #getblock  
 > **Auteur** : Martial Zinsou
 
 ---
